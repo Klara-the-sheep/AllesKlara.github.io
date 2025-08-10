@@ -1,0 +1,2330 @@
+@font-face {
+    font-family: 'Salsa';
+    src: url(assets/Fonts/Salsa-Regular.ttf);
+}
+@font-face {
+    font-family: 'PlayfairDisplay_italic';
+    src: url(assets/Fonts/PlayfairDisplay-Italic-VariableFont_wght.ttf);
+}
+@font-face {
+    font-family: 'MajorMono';
+    src: url(assets/Fonts/MajorMonoDisplay-Regular.ttf);
+}
+@font-face {
+    font-family: 'YesevaOne';
+    src: url(assets/Fonts/YesevaOne-Regular.ttf);
+}
+* {
+    box-sizing: border-box;
+}
+
+html {
+    height: 100%;
+}
+
+body {
+    margin: 0;
+    display: flex; /* This makes the body a flex container */
+    flex-direction: column; /* Sets the flex container to have a vertical column layout. */
+    min-height: 100vh; /* Ensures that the body takes up at least the full height of the viewport. */
+    box-sizing: inherit;
+    background-color: darkseagreen;
+}
+
+
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+/* Seitenüberschrift/Titel anfang*/
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+header a div {
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: italic;
+    font-weight: bold;
+    font-size: 8em;
+    text-align: center;
+    color: #36401f;
+    padding-top: 50px;
+    padding-bottom: 20px;
+    margin: 0;
+}
+a div:hover {
+    color: #5b702c;
+}
+header a {
+    text-decoration: none;
+}
+header {
+    background-color: darkseagreen;
+}
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+/* Seitenüberschrift/Titel Ende*/
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+
+
+
+
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+/* Navigationsbar anfang*/
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+.navigationbar {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    border-top: #36401f 1px solid;
+    border-bottom: #36401f 1px solid;
+}
+.parent {
+    display: block;
+    position: relative;
+    float: left;
+    line-height: 40px;
+    background-color: darkseagreen;
+}
+.parent a {
+    padding: 10px 24px;
+    color: #36401f;
+    text-decoration: none;
+}
+
+.parent:hover>ul {
+    display: block;
+    position: absolute;
+    z-index: 2;
+}
+.child {
+    display: none;
+}
+.child li {
+    background-color: darkseagreen; 
+    line-height: 40px;
+    border-bottom: #36401f 1px solid;
+    width: 100%;
+}
+.child li a {
+    color: #36401f;
+}
+
+header nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0px;
+    min-width: 12em;
+}
+ul ul ul {
+    left: 100%;
+    top: -1px;
+    margin-left: 1px;
+}
+.topzero {
+    left: 100%;
+    top: 0px;
+    margin-left: 1px;
+}
+.navigationbar li:hover:not(.active) {
+    background-color: #9eae79;	
+}
+.parent li a:hover:not(.active) {
+    background-color: #9eae79;
+}
+.expand {
+    font-size: 12px;
+    float: right;
+    margin-right: 5px;
+}
+.upperBorder {
+    border-top: #36401f 1px solid;
+}
+/* Allgemeine Regel für alle Links - Schriftfarbe ändern */
+.navigationbar a.activenav {
+    color: #36401f; /* Textfarbe für das aktive Element */
+}
+
+/* Spezifische Regel für Hauptmenü (Rezepte, Fotografie, Über mich) - Hintergrundfarbe ändern */
+.navigationbar > .parent > a.activenav {
+    background-color: #da7e28; /* Hintergrundfarbe für direkt ausgewähltes Hauptmenü-Element */
+    color: #fff; /* Textfarbe für direkt ausgewähltes Hauptmenü-Element */
+}
+
+/* Hauptmenüelemente, wenn ein Untermenü aktiv ist */
+.navigationbar > .parent.parent-activenav > a {
+    background-color: #7b9a6c; /* Hintergrundfarbe, wenn ein Untermenü aktiv ist */
+    color: #fff; /* Textfarbe für übergeordnetes aktives Element */
+}
+
+/* Keine Hintergrundfarbe für Untermenü-Elemente */
+.navigationbar .child a.activenav,
+.navigationbar .child .parent-activenav > a {
+    background-color: transparent; /* Keine Hintergrundfarbe für aktive Untermenü-Elemente */
+    color: #d132dd; /* Textfarbe für aktive Untermenü-Elemente */
+    color: #4d64c2;
+    color: #fff;
+}
+
+
+
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+/* Navigationsbar ende*/
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+
+
+
+
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+/* Index anfang*/
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+div.main-index {
+    height: 46rem;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-evenly;
+    
+}
+.vl {
+    height: 100%;
+    width: 1px;
+    background-color: #36401f;
+}
+.hl {
+    display: none;
+}
+div.recipes {
+    height: 46rem;
+    display: flex;
+    text-align: center;
+    justify-content: flex-start;
+    align-items: center;
+    flex-shrink: 1;
+    flex-basis: 40%;
+    flex-direction: column;
+}
+div.photography {
+    height: 46rem;
+    display: flex;
+    text-align: center;
+    justify-content: flex-start;
+    align-items: center;
+    flex-shrink: 1;
+    flex-basis: 40%;
+    flex-direction: column;
+}
+div.recipes img {
+    height: 300px;
+    width: auto;
+    margin-top: 1em;
+    margin-bottom: 2em;
+}
+div.photography img {
+    height: 300px;
+    width: auto;
+    margin-top: 1em;
+    margin-bottom: 2em;
+}
+#recipebutton {
+    text-decoration: none;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 50px;
+    background-color: #decf91;
+    color: #7b4d29;
+    padding: 50px;
+    width: 100%;
+    border-radius: 10px;
+    
+}
+#recipebutton:hover {
+    background-color: rgb(173, 170, 152);
+}
+#photographybutton {
+    text-decoration: none;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 50px;
+    background-color: #8294ad;
+    color: #1f1d60;
+    padding: 50px;
+    width: 100%; 
+    border-radius: 10px;
+    
+}
+#photographybutton:hover {
+    background-color: rgb(148, 156, 164);
+}
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+/* Animation*/
+#sheepgroup {
+    height: 170px;
+    width: 100vw;
+}
+#sheep1 {
+    position: relative;
+    animation:moveSheep 15s linear infinite;
+    width: 100vw;
+}
+#sheep1-head {
+    position: absolute;
+    top: 10px;
+    left: 0;
+    animation: moveHead 1s ease-in-out infinite;
+    width: 150px;
+    height: auto;
+    object-fit: cover;
+}
+#sheep1-body {
+    position: absolute;
+    top: 10px;
+    left: 0;
+    animation: moveBody 1s ease-in-out infinite;
+    width: 150px;
+    height: auto;
+    object-fit: cover;
+}
+#sheep1-frontfeet1 {
+    position: absolute;
+    top: 10px;
+    left: 0;
+    animation: moveLegFront1 1s ease-in-out infinite;
+    width: 150px;
+    height: auto;
+    object-fit: cover;
+}
+#sheep1-frontfeet2 {
+    position: absolute;
+    top: 10px;
+    left: 0;
+    animation: moveLegBack1 1s ease-in-out infinite;
+    width: 150px;
+    height: auto;
+    object-fit: cover;
+}
+#sheep1-backfeet1 {
+    position: absolute;
+    top: 10px;
+    left: 0;
+    animation: moveLegFront2 1s ease-in-out infinite;
+    width: 150px;
+    height: auto;
+    object-fit: cover;
+}
+#sheep1-backfeet2 {
+    position: absolute;
+    top: 10px;
+    left: 0;
+    animation: moveLegBack2 1s ease-in-out infinite;
+    width: 150px;
+    height: auto;
+    object-fit: cover;
+}
+
+
+#sheep2 {
+    position: relative;
+    animation:moveSheep 15s linear infinite;
+    width: 100vw;
+}
+#sheep2-head {
+    position: absolute;
+    top: 60px;
+    left: 350px;
+    animation: moveHead 1s ease-in-out infinite;
+    width: 150px;
+    height: auto;
+    object-fit: cover;
+}
+#sheep2-body {
+    position: absolute;
+    top: 60px;
+    left: 350px;
+    animation: moveBody 1s ease-in-out infinite;
+    width: 150px;
+    height: auto;
+    object-fit: cover;
+}
+#sheep2-frontfeet1 {
+    position: absolute;
+    top: 60px;
+    left: 350px;
+    animation: moveLegFront1 1s ease-in-out infinite;
+    width: 150px;
+    height: auto;
+    object-fit: cover;
+}
+#sheep2-frontfeet2 {
+    position: absolute;
+    top: 60px;
+    left: 350px;
+    animation: moveLegBack1 1s ease-in-out infinite;
+    width: 150px;
+    height: auto;
+    object-fit: cover;
+}
+#sheep2-backfeet1 {
+    position: absolute;
+    top: 60px;
+    left: 350px;
+    animation: moveLegFront2 1s ease-in-out infinite;
+    width: 150px;
+    height: auto;
+    object-fit: cover;
+}
+#sheep2-backfeet2 {
+    position: absolute;
+    top: 60px;
+    left: 350px;
+    animation: moveLegBack2 1s ease-in-out infinite;
+    width: 150px;
+    height: auto;
+    object-fit: cover;
+}
+
+
+#sheep3 {
+    position: relative;
+    animation:moveSheep 15s linear infinite;
+    width: 100vw;
+}
+#sheep3-head {
+    position: absolute;
+    top: 35px;
+    left: 700px;
+    animation: moveHead 1s ease-in-out infinite;
+    width: 150px;
+    height: auto;
+    object-fit: cover;
+}
+#sheep3-body {
+    position: absolute;
+    top: 35px;
+    left: 700px;
+    animation: moveBody 1s ease-in-out infinite;
+    width: 150px;
+    height: auto;
+    object-fit: cover;
+}
+#sheep3-frontfeet1 {
+    position: absolute;
+    top: 35px;
+    left: 700px;
+    animation: moveLegFront1 1s ease-in-out infinite;
+    width: 150px;
+    height: auto;
+    object-fit: cover;
+}
+#sheep3-frontfeet2 {
+    position: absolute;
+    top: 35px;
+    left: 700px;
+    animation: moveLegBack1 1s ease-in-out infinite;
+    width: 150px;
+    height: auto;
+    object-fit: cover;
+}
+#sheep3-backfeet1 {
+    position: absolute;
+    top: 35px;
+    left: 700px;
+    animation: moveLegFront2 1s ease-in-out infinite;
+    width: 150px;
+    height: auto;
+    object-fit: cover;
+}
+#sheep3-backfeet2 {
+    position: absolute;
+    top: 35px;
+    left: 700px;
+    animation: moveLegBack2 1s ease-in-out infinite;
+    width: 150px;
+    height: auto;
+    object-fit: cover;
+}
+
+
+#sheep4 {
+    position: relative;
+    animation:moveSheep 15s linear infinite;
+    width: 100vw;
+}
+#sheep4-head {
+    position: absolute;
+    top: 35px;
+    left: -400px;
+    animation: moveHead 1s ease-in-out infinite;
+    width: 150px;
+    height: auto;
+    object-fit: cover;
+}
+#sheep4-body {
+    position: absolute;
+    top: 35px;
+    left: -400px;
+    animation: moveBody 1s ease-in-out infinite;
+    width: 150px;
+    height: auto;
+    object-fit: cover;
+}
+#sheep4-frontfeet1 {
+    position: absolute;
+    top: 35px;
+    left: -400px;
+    animation: moveLegFront1 1s ease-in-out infinite;
+    width: 150px;
+    height: auto;
+    object-fit: cover;
+}
+#sheep4-frontfeet2 {
+    position: absolute;
+    top: 35px;
+    left: -400px;
+    animation: moveLegBack1 1s ease-in-out infinite;
+    width: 150px;
+    height: auto;
+    object-fit: cover;
+}
+#sheep4-backfeet1 {
+    position: absolute;
+    top: 35px;
+    left: -400px;
+    animation: moveLegFront2 1s ease-in-out infinite;
+    width: 150px;
+    height: auto;
+    object-fit: cover;
+}
+#sheep4-backfeet2 {
+    position: absolute;
+    top: 35px;
+    left: -400px;
+    animation: moveLegBack2 1s ease-in-out infinite;
+    width: 150px;
+    height: auto;
+    object-fit: cover;
+}
+
+
+
+#sheep5 {
+    position: relative;
+    animation:moveSheep 15s linear infinite;
+    width: 100vw;
+}
+#sheep5-head {
+    position: absolute;
+    top: 50px;
+    left: -600px;
+    animation: moveHead 1s ease-in-out infinite;
+    width: 150px;
+    height: auto;
+    object-fit: cover;
+}
+#sheep5-body {
+    position: absolute;
+    top: 50px;
+    left: -600px;
+    animation: moveBody 1s ease-in-out infinite;
+    width: 150px;
+    height: auto;
+    object-fit: cover;
+}
+#sheep5-frontfeet1 {
+    position: absolute;
+    top: 50px;
+    left: -600px;
+    animation: moveLegFront1 1s ease-in-out infinite;
+    width: 150px;
+    height: auto;
+    object-fit: cover;
+}
+#sheep5-frontfeet2 {
+    position: absolute;
+    top: 50px;
+    left: -600px;
+    animation: moveLegBack1 1s ease-in-out infinite;
+    width: 150px;
+    height: auto;
+    object-fit: cover;
+}
+#sheep5-backfeet1 {
+    position: absolute;
+    top: 50px;
+    left: -600px;
+    animation: moveLegFront2 1s ease-in-out infinite;
+    width: 150px;
+    height: auto;
+    object-fit: cover;
+}
+#sheep5-backfeet2 {
+    position: absolute;
+    top: 50px;
+    left: -600px;
+    animation: moveLegBack2 1s ease-in-out infinite;
+    width: 150px;
+    height: auto;
+    object-fit: cover;
+}
+@keyframes moveLegFront1 {
+    0%, 100% {transform: rotate(0);}
+    50% {transform: rotate(-20deg);}
+}
+
+@keyframes moveLegBack1 {
+    0%, 100% {transform: rotate(0);}
+    50% {transform: rotate(-15deg);}
+}
+@keyframes moveLegFront2 {
+    0%, 100% {transform: rotate(0);}
+    50% {transform: rotate(15deg);}
+}
+@keyframes moveLegBack2 {
+    0%, 100% {transform: rotate(0);}
+    50% {transform: rotate(20deg);}
+}
+@keyframes moveBody {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+@keyframes moveHead {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-5px); }
+    0%, 100% { transform: rotate(0); }
+    50% { transform: rotate(-10deg);}
+}
+@keyframes moveSheep {
+    0% { transform: translateX(-45%); }
+    100% { transform: translateX(130%); }
+}
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+/* Index ende*/
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+
+
+
+
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+/* Footer anfang*/
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+footer {
+    background: #606e40;
+    height: 200px;
+    margin-top: auto; /* Push the footer to the bottom */
+}
+.footer {
+    display: grid;
+    height: 200px;
+}
+#footer {
+    height: 200px;
+}
+.footertext {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+.footertext a {
+    text-decoration: none;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 25px;
+    color: #b6c78f; 
+} 
+.footertext a:hover {
+    color: #e9967a;
+    /* color: #8b7529;
+    color: #C6F0FF; */
+}
+.linkimage {
+    display: flex;
+    align-items: center; 
+    justify-content: center;
+    gap: 50px;
+}
+.responsive {
+    height: 50px;
+}
+.copyright {
+    display: flex;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 14px;
+    text-align: center;
+    color: #b6c78f;
+    align-items: center;
+    justify-content: center;
+}
+#date {
+    margin-left: 10px;
+    margin-right: 3px;
+}
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+/* Footer ende*/
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+
+
+
+
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+/* Impressum anfang*/
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+.ImpressumKontakt { /* Auch für Kontaktüberschrift */
+    font-size: 3em;
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #36401f;
+}
+.impressum {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    font-size: 1.25em;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #36401f;
+}
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+/* Impressum ende*/
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+/* Datenschutz anfang*/
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+.dataprotection-text {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #36401f;
+    margin-left: 10em;
+    margin-right: 10em;
+}
+.dataprotection-text a {
+    color: #36401f;
+}
+
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+/* Datenschutz ende*/
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+/* Über mich anfang*/
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+div#aboutMe {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 2em;
+} 
+div.self-image {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+}
+#self-image {
+    height: auto;
+    width: 400px;
+    border-radius: 100%;
+    /* position: absolute; */
+    /* right: 12em; */
+    margin: 4em;
+    /* float: right; */
+}
+#gif-sheep {
+    width: 500px;
+    height: auto;
+    margin-right: 2em;
+    border-radius: 10px;
+}
+div.selftext {
+    margin: 2.5em;
+    margin-bottom: 0;
+    font-size: 1.15em;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #36401f;
+    background-color: #91af81;
+    padding: 20px;
+    border-radius: 15px;
+}
+div.selftext p {
+    margin-top: 0.5em;
+    margin-bottom: 0.5em;
+}
+#Name {
+    font-family: Salsa;
+    font-size: 3.5em;
+}
+a#portfoliobutton{
+    text-decoration: none;
+}
+a#portfoliobutton{
+    text-decoration: none;
+}
+#portfoliobutton {
+    font-size: 2em;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #36401f;
+    background-color: #91af81;
+    color: #36401f;
+    display: flex;
+    justify-content: center;
+    width: 15vw;
+    margin: 0 auto;
+    margin-bottom: 1em;
+    transition: all 0.5s;
+    cursor: pointer;
+}
+#portfoliobutton span {
+    cursor: pointer;
+    display: inline-block;
+    position: relative;
+    transition: 0.5s;
+}
+#portfoliobutton span:after {
+    content: '»';
+    /* content: '\27A4'; */
+    position: absolute;
+    opacity: 0;
+    top: 0;
+    right: -15px;
+    transition: 0.5s;
+}
+#portfoliobutton:hover span {
+    padding-right: 40px;
+}
+#portfoliobutton:hover span:after {
+    opacity: 1;
+    right: 0;
+}
+#portfoliobutton:hover {
+    background-color: #c8e5b9;
+}
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+/* Über mich ende*/
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+
+
+
+
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+/* Kontakt anfang*/
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+
+main.mainKontakt {
+    margin-left: 7em;
+    margin-right: 7em;
+}
+form {
+    width: 100%;
+}
+.contact-field {
+    border: 1px solid #36401f;
+    border-radius: 10px;
+    display: grid;
+    grid-template-columns: 15% 85%;
+    justify-items: start;
+    padding: 1em;
+    background-color: #91af81;
+    height: 25em;
+} 
+.front-writing {
+    grid-column-start: 1;
+    grid-column-end: 2;
+    padding: 6px;
+    font-size: 1.25em;
+    color: #36401f;
+    font-family: Arial, serif;
+}
+.Feld {
+    width: 75%;
+    border: 1px solid gray;
+}
+#message-text {
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 5;
+    grid-row-end: 6;
+    padding: 6px;
+    font-size: 1.25em;
+    color: #36401f;
+    font-family: Arial, serif;
+    align-self: center;
+}
+.Feldn {
+    width: 99%;
+    height: 10em;
+    border: 1px solid gray;
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 6;
+    grid-row-end: 7;
+    margin-left: 6px;
+
+}
+#checkbox {
+    width: 95%;
+}
+div#checkbox {
+    grid-column-start: 1;
+    grid-column-end: 3;
+    display: flex;
+    align-items: center;
+}
+.back-writing {
+    font-family: arial, serif; 
+    font-size: 16px;
+    color: #36401f;  
+}
+#submitButton {
+    float: right;
+    margin-top: 1em;
+    background-color: #739361;
+    border: none;
+    color: black;
+    padding: 8px;
+    font: 1.2em Arial, serif;
+    margin-bottom: 1.5em;
+    border-radius: 10px;
+}
+#submitButton:hover {
+    background-color: #5e761e;
+    cursor: pointer;
+}
+input,textarea {
+    background-color: #efefef;
+    border-radius: 5px;
+}
+input:invalid {
+    border: 2px solid #ff5e5e;
+}
+textarea:invalid {
+    /* background-color: #f6d1d1; */
+    border: 2px solid #ff5e5e;
+}
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+/* Kontakt ende*/
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+
+
+
+
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+/* Gallerie anfang*/
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+.gridcontainer {
+    display: grid;
+    grid-template-columns: 20% 80%;
+    grid-template-rows: auto;
+    grid-template-areas: 
+        "sidebar main";
+}
+.sidebar-gallery {
+    grid-area: sidebar;
+    margin-left: 50px;
+    border-right: 1px solid #1f1d60; 
+    margin-top: 165px;
+    margin-bottom: 10px;
+}
+.main-gallery {
+    grid-area: main;
+}
+.filter-list {
+    position: sticky;
+    top: 100px;
+}
+/* .filter-list ul{
+    color: #1f1d60;
+    margin-left: 30px;
+} */
+.filter-list ul {
+    color: #1f1d60;
+    list-style: none;
+    margin: 0;
+    padding: 0px;
+    min-width: 12em;
+}
+.filter-list ul li {
+    cursor: pointer;
+    list-style: none;
+    margin: 20px auto;
+    padding: 5px 0px 5px 5px;
+    font-size: 1.5em;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    width: 96%;
+}
+.filter-list li:hover {
+    /* color: #8f5208; */
+    color: #804600;
+}
+
+.filter-list li.activegallery {
+    background-color: #c3defa;
+    color: #0e1754;
+    border-radius: 10px;
+}
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 40px 20px 0 20px;
+}
+
+.container .heading {
+    width: 65%;
+    padding-bottom: 50px;
+}
+
+.container .heading h3 {
+    font-size: 4em;
+    font-weight: bolder;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #1f1d60;
+    font-family: PlayfairDisplay;
+    color: #1f1d60;
+}
+
+.container .box {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.container .box .image-column {
+    display: flex;
+    flex-direction: column;
+    width: 32.5%;
+}
+
+.container .box .image-column img {
+    width: 100%;
+    margin-bottom: 15px;
+    border-radius: 5px;
+}
+.gallery-item {
+    cursor: pointer;
+}
+.gallery-item:hover {
+    opacity: 0.85;
+}
+
+.lightbox {
+    position: fixed;
+    display: none;
+    background-color: rgba(0, 0, 0, 0.6);
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    top: 0;
+    left: 0;
+}
+.lightbox-content {
+    position: relative;
+    width: 65%;
+    height: 65%;
+    margin: 5% auto;
+    margin-top: 9.4em;
+    display: block;
+    text-align: center;
+}
+.lightbox-content img {
+    max-width: 100%;
+    max-height: 100%;
+    border: 6px solid #fff;
+    object-fit: cover;
+}
+.lightbox-caption {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+    color: #fff;
+    padding: 10px 0;
+    font-size: 16px;
+}
+.lightbox-prev,
+.lightbox-next {
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.8);
+    color: #ebebeb;
+    padding: 10px;
+    top: 45%;
+    cursor: pointer;
+}
+.lightbox-prev {
+    left: -50px;
+}
+.lightbox-next {
+    right: -50px;
+} 
+div.fa.fa-angle-right.lightbox-next::before {
+    font-size: 40px;
+}
+div.fa.fa-angle-left.lightbox-prev::before {
+    font-size: 40px;
+}
+.lightbox-close {
+    position: absolute;
+    top: 0px;
+    right: -50px;
+    background-color: rgba(0, 0, 0, 0.8);
+    color: #fff;
+    padding: 10px;
+    cursor: pointer;
+    font-size: 40px;
+    border: none;
+    outline: none;
+}
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+/* Gallerie ende*/
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+
+
+
+
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+/* Rezepte Übersicht anfang*/
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+.sidebar-rezepte{
+    grid-area: sidebar;
+    margin-left: 50px;
+    border-right: 1px solid #7b4d29; 
+    margin-top: 165px;
+    margin-bottom: 10px;
+}
+.main-rezepte {
+    grid-area: main;
+    font-size: 20px; /* Increased text to enable scrolling */
+    padding: 0px 10px;
+    list-style: none;
+}
+.container .headingrezepte {
+    width: 65%;
+    padding-bottom: 50px;
+    align-items: center;
+    text-align: center;
+}
+
+.container .headingrezepte h3 {
+    font-size: 4em;
+    font-weight: bolder;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #7b4d29;
+    font-family: PlayfairDisplay;
+    color: #7b4d29;
+}
+
+#label {
+    position: relative;
+    cursor: pointer;
+    margin: 8px;
+}
+#label {
+    position: sticky;
+    top: 100px;
+}
+#searchbar {
+    background-color: #b4d3a6;
+    width: 0px;
+    transition: width 1s, border-radius 1s;
+    border-radius: 50%;
+    border-color: transparent;
+    outline: none;
+    padding: 12px 20px 10px 16px;
+    color: #b4d3a6;
+    cursor: pointer;
+}
+#searchbar:focus {
+    border-radius: 10px;
+    width: 75%;
+    color: black;
+    cursor: pointer;
+}
+.magnifyingGlass {
+    font-size: 20px;
+    /* color: #36401f; */
+    color: #7b4d29;
+    display: inline-block;
+    position: absolute;
+    left: 9px;
+    bottom: -1.5px;
+    transition: 0.4s;
+    cursor: pointer;
+}
+#searchbar:focus + .magnifyingGlass {
+    opacity: 0;
+}
+.filter-list-rezepte {
+    position: sticky;
+    top: 150px;
+}
+.filter-list-rezepte ul {
+    list-style: none;
+    /* margin: 0; */
+    padding: 0px;
+    /* min-width: 12em; */
+}
+.filter-list-rezepte li.activerecipe {
+    background-color: #decf91;
+    color: #7b4d29;
+    border-radius: 10px;
+}
+
+.filter-list-rezepte button.activerecipebtn {
+    background-color: #decf91;
+    color: #0e1754;
+    border-radius: 10px;
+}
+
+.filter-list-rezepte button.activerecipebtn_sub {
+    background-color: #b4b0a0;
+    color: #0e1754;
+    border-radius: 10px;
+}
+
+/* Dropdown container (hidden by default).*/
+/* .dropdown-container {
+display: none;
+padding-left: 8px;
+}
+.filter-list-rezepte {
+    margin-left: 30px;
+} */
+
+.dropdown-container {
+    display: none;
+    padding-left: 20px;
+    margin-left: 20px;
+}
+/* .dropdown-container li {
+    margin-left: 30px;
+} */
+
+/* Style the sidenav links and the dropdown button */
+.filter-list-rezepte li, .dropdown-btn {
+    padding: 5px 0px 5px 5px;
+    margin: 20px auto;
+    text-decoration: none;
+    font-size: 1.5em;
+    color: #7b4d29;
+    display: block;
+    border: none;
+    background: none;
+    width: 96%;
+    text-align: left;
+    cursor: pointer;
+    outline: none;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.filter-list-rezepte a:hover, .dropdown-btn:hover {
+    color: #f1f1f1;
+}
+
+.fa {
+    font-size: 1em;
+}
+
+.main-rezepte a {
+    text-decoration: none;
+    margin-left: 3em;
+    margin-right: 3em;
+}
+.recipelink {
+    width: 100%;
+    background-color: #e8d69b;
+    padding: 2em;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 2em;
+    border-radius: 10px;
+}
+.recipelink h2 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 4.5rem;
+    color: #7b4d29;
+    margin-top: 0.2em;
+    margin-bottom: 0.5em;
+}
+.recipelink div h2:hover {
+    color: #738c39;
+}
+
+.recipelink div p {
+    margin-top: 30px;
+    padding: 3px 6px;
+    border: 1px solid #1c170f;
+    border-radius: 40px;
+    width: 80px;
+    text-align: center;
+    font-size: 14px;
+    color: #7b4d29;
+    background-color:  #d8c797;
+}
+.recipelink img {
+    border-radius: 10px;
+    object-fit: cover;
+    height: 250px;
+    width: 250px;
+}
+/* .burgerdisplay {
+    display: none;
+} */
+/* Erster Eintrag in der Hauptnavigation ausblenden */
+.sidebar-rezepte .dropdown-container li:first-child {
+    display: none;
+}
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+/* Rezepte Übersicht ende*/
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+/* Portfolio anfang*/
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+#main-portfolio {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+}
+.container .headingportfolio {
+    width: 65%;
+    padding-bottom: 50px;
+    align-items: center;
+    text-align: center;
+}
+
+.container .headingportfolio h3 {
+    font-size: 4em;
+    font-weight: bolder;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #750000;
+    font-family: PlayfairDisplay;
+    color: #750000;
+}
+.portfolio-theme {
+    /* background-color: #b16620; 
+    background-color: #CF9C93;
+    background-color: #F4B8AE;
+    background-color: #FFE0D9;
+    background-color: #FF924F;*/
+    background-color: #EB933B;
+    padding: 2em;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 10px;
+    margin: 3em;
+    margin-bottom: 2em;
+}
+.portfolio-theme h2 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 4.5rem;
+    /* color: #9eae79; */
+    color: #750000;
+    /* color: #1D4200; */
+    margin-top: 0.2em;
+    margin-bottom: 0.5em;
+}
+a .portfolio-theme div h2:hover {
+    color: #738c39;
+}
+
+.portfolio-theme div p {
+    margin-top: 30px;
+    margin-left: 3em;
+    padding: 3px 6px;
+    width: 50vw;
+    font-size: 25px;
+    /* color: #9eae79; */
+    color: #750000;
+    /* color: #1D4200; */
+    /* background-color:  #d8c797; */
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.portfolio-theme img {
+    border-radius: 10px;
+    object-fit: cover;
+    height: auto;
+    /* width: 400px; */
+    cursor: pointer;
+    width: 22%;
+}
+.portfolio-theme video {
+    border-radius: 10px;
+    width: 33%;
+    height: auto;
+    align-self: center;
+}
+.portfolio-theme .wide-picture {
+    border-radius: 10px;
+    object-fit: cover;
+    height: auto;
+    /* width: 500px; */
+    width: 30%;
+}
+#main-portfolio a{
+    text-decoration: none;
+}
+.articlelink div h2{
+    margin: 0.5em 0;
+}
+
+
+
+.lightbox_portfolio {
+    position: fixed;
+    display: none;
+    background-color: rgba(0, 0, 0, 0.6);
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    top: 0;
+    left: 0;
+}
+.lightbox-portfolio-content {
+    position: relative;
+    width: 65%;
+    height: 75%;
+    margin: 5% auto;
+    margin-top: 9.4em;
+    display: block;
+    text-align: center;
+}
+.lightbox-portfolio-content img {
+    max-width: 100%;
+    max-height: 100%;
+    border: 6px solid #fff;
+    object-fit: cover;
+}
+.close_lightbox_portfolio {
+    position: absolute;
+    top: 0px;
+    right: -50px;
+    background-color: rgba(0, 0, 0, 0.8);
+    color: #fff;
+    padding: 10px;
+    cursor: pointer;
+    font-size: 20px;
+    border: none;
+    outline: none;
+    border-radius: 5px;
+}
+
+.portfolio-heading {
+    font-size: 5vw;
+    font-weight: bolder;
+    padding-bottom: 10px;
+    font-family: Salsa;
+    color: #750000;
+    text-align: left;
+    font-style: normal;
+    margin: 1em 0;
+    margin-left: 0.7em;
+    margin-bottom: 0.5em;
+    padding: 0;
+}
+
+.informationtext {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 1.5em;
+    margin: 0.5em 4em;
+    color: #3f0a0a;
+}
+body.noscroll {
+    overflow: hidden;
+}
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+/* Portfolio ende*/
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+
+
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+/* Rezeptseiten anfang*/
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+.main-recipes {
+    margin: 5rem 20rem;
+    display: grid;
+    grid-template-columns: 65% 35%;
+    grid-template-rows: auto auto;
+    grid-template-areas:
+        "Vortext Bild"
+        "Zutaten Bild"
+        "Zubereitung Zubereitung "
+        "Anmerkung Anmerkung"; 
+}
+#head-text {
+    grid-area: "Vortext";
+}
+#ingredients {
+    grid-area: "Zutaten";
+}
+.image-time {
+    grid-area: Bild;
+    display: grid;
+    grid-template-columns: 100%;
+    grid-template-rows: auto;
+    grid-template-areas: 
+        "Image"
+        "Time";
+}
+#recipe-image {
+    grid-area: Image;
+    justify-self: end;
+    margin-top: 5rem;
+    border-radius: 10px;
+    object-fit: cover;
+    height: 400px;
+    width: 400px;
+}
+.time {
+    grid-area: Time;
+    justify-self: end;
+    align-self: end;
+    display: flex;
+    justify-content: space-between;
+    align-content: center; 
+    border: 2px solid #527048;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    color: #36401f;
+    background-color: #b4d3a6;
+    padding: 4px;
+}
+.timerecipe { 
+    display: flex;
+    align-items: center;
+    /* padding: 4px;*/
+    font-size: 1em;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 0;
+    margin-left: 8px;
+}
+.amount {
+    grid-area: Time;
+    justify-self: end;
+    align-self: end;
+    display: flex;
+    justify-content: space-between;
+    align-content: center; 
+    border: 2px solid #527048;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    margin-right: 10em;
+    color: #36401f;
+    background-color: #b4d3a6;
+    padding: 4px;
+}
+.amount-number { 
+    display: flex;
+    align-items: center;
+    /* padding: 4px;*/
+    font-size: 1em;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 0;
+    margin-left: 8px;
+}
+.printPDF {
+    display: inline-block;
+    grid-area: Obertext;
+    margin-bottom: 0.5em;
+    background-color: #b4d3a6;
+    color: #36401f;
+    font-size: 1em;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    border: 1px solid #527048;
+    padding: 6px 8px;
+    border-radius: 10px;
+    cursor: pointer;
+    text-decoration: none;
+}
+#preparation {
+    grid-area: Zubereitung;
+    background-color: #9cc89c;
+    border: 2px solid #527048;
+    border-radius: 10px;
+    padding-left: 1em;
+    padding-bottom: 20px;
+    color: #36401f;
+    margin-bottom: 30px;
+}
+#head-text {
+    margin-left: 15px;
+    color: #36401f
+}
+#head-text h1 {
+    font-size: 4em;
+    font-family: Salsa;
+    margin-top: 0.5em;
+    margin-bottom: 0.5em;
+    display: block;
+}
+.unterüberschrift {
+    margin-left: 2em;
+    font-size: 0.6em;
+}
+#head-text p {
+    font-size: 1em;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-bottom: 30px;
+}
+#ingredients h2 {
+    font-size: 1.5em;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+#ingredients ul li {
+    font-size: 0.9em;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 8px 0;
+}
+#ingredients h3 {
+    font-size: 1.1em;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+#ingredients {
+    padding-left: 1em;
+    background-color: #a0b9a0;
+    border: 2px solid #527048;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    color: #36401f
+}
+#preparation h3 {
+    font-size: 1.1em;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+#preparation h2 {
+    font-size: 1.5em;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+#preparation p {
+    font-size: 0.9em;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-left: 20px;
+    margin-right: 15px;
+}
+#Anmerkung {
+    grid-area: Anmerkung;
+    background-color: #7ca073;
+    border: 2px solid #527048;
+    border-radius: 10px;
+    padding-left: 1em;
+    padding-bottom: 20px;
+    color: #36401f
+}
+#Anmerkung h2 {
+    font-size: 1.1em;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+#Anmerkung p {
+    font-size: 0.9em;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-left: 20px;
+}
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+/* Rezeptseiten ende*/
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+
+
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+/* Seitenübergreifend anfang*/
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+a.back-button{
+    text-decoration: none;
+}
+.back-button {
+    font-size: 1.5em;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 10px;
+    border-radius: 10px;
+    /* border: 1px solid #36401f;
+    background-color: #91af81; */
+    color: #36401f;
+    display: flex;
+    justify-content: start;
+    width: 5vw;
+    margin: 0 1em;
+    margin-top: 0.5em;
+    transition: all 0.5s;
+    cursor: pointer;
+}
+.back-button span {
+    cursor: pointer;
+    display: inline-block;
+    position: relative;
+    transition: 0.5s;
+}
+.back-button span:after {
+    content: 'Zurück';
+    position: absolute;
+    opacity: 0;
+    top: 0;
+    right: -70px;
+    /* right: -100px; */
+    transition: 0.5s;
+}
+.back-button:hover span {
+    padding-right: 100px;
+}
+.back-button:hover {
+    /* width: 7vw; */
+    width: 145px;
+    transition: 0.5s;
+}
+.back-button:hover span:after {
+    opacity: 1;
+    right: 0;
+}
+.back-button:hover {
+    background-color: #c8e5b9;
+}
+.change .bar1 {
+    transform: rotate(45deg) /* translate(-5px, 5px) */;
+    transform-origin: left center;
+}
+.change .bar2 {
+    opacity: 0;
+    /* transform: rotate(135deg);
+    margin-left: 0;
+    transform-origin: center; */
+}
+.change .bar3 {
+    transform: rotate(-45deg) /* translate(-5px, -5px) */; 
+    transform-origin: left center;
+}
+#topBtn {
+    display: none;
+    position: fixed;
+    bottom: 20px;
+    left: 10vw;
+    z-index: 99;
+    font-size: 18px;
+    border: none;
+    outline: none;
+    background-color: #c3defa;
+    color: #1f1d60;
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 5px;
+}
+  
+#topBtn:hover {
+    background-color: #7992ac;
+}
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+/* Seitenübergreifend ende*/
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+
+@media (max-width: 2024px) {
+    @keyframes moveSheep {
+        0% { transform: translateX(-60%); }
+        100% { transform: translateX(150%); }
+    }
+}
+
+@media (max-width: 1822px) {
+    .main-recipes {
+        grid-template-columns: 100%;
+        grid-template-rows: auto;
+        grid-template-areas: 
+            "Vortext"
+            "Bild"
+            "Zutaten"
+            "Zubereitung"
+            "Anmerkung";
+    }
+    #head-text {
+        grid-area: "Vortext";
+    }
+    #recipe-image {
+        justify-self: start;
+        margin: 2em 0;
+    }
+    #ingredients {
+        grid-area: "Zutaten";
+    }
+    .time {
+        margin-bottom: 2em;
+    }
+    .amount {
+        margin-bottom: 2em;
+    }
+    .image-time {
+        grid-template-columns: 60% 40%;
+        grid-template-areas: "Image Time";
+  
+    }
+}
+
+@media (max-width: 1440px) {
+    .main-recipes {
+        margin: 5rem;
+    }
+}
+
+@media (min-width: 1375px) {
+    .burger-menu {
+        display: none;
+    }
+}
+
+@media (max-width: 1374px) {
+    .gridcontainer {
+        display: block;
+    }
+    .sidebar-rezepte {
+        display: none;
+        width: 100%;
+        margin: 0;
+        margin-top: 2em;
+        border: none;
+        text-align: center;
+    }
+    .sidebar-gallery {
+        display: none;
+        width: 100%;
+        margin: 0;
+        margin-top: 2em;
+        border: none;
+        text-align: center;
+    }
+    .main-rezepte {
+        width: 100%;
+    }
+    .main-gallery {
+        width: 100%;
+    }
+    .recipelink h2 {
+        font-size: 5vw;
+    }
+    .burger-menu-center {
+        border-bottom: #36401f 1px solid;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-image: none;
+        background-color: darkseagreen;
+    }
+    .burger-menu {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        width: 40px;
+        height: 35px;
+        cursor: pointer;
+        margin: 10px;
+        gap: 10px; 
+    }
+    .burger-menu div {
+        width: 40px;
+        /* width: 100%; */
+        height: 4px;
+        background-color: #36401f;
+        /* margin: 3px 0; */
+        transition: 0.4s;
+        border-radius: 5px;
+    }
+    .sidebar-rezepte.active {
+        /* display: block; */
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    /* Erster Eintrag im Burger-Menü anzeigen */
+    .sidebar-rezepte.active .dropdown-container li:first-child {
+        display: block;
+    }
+    .sidebar-gallery.active {
+        /* display: block; */
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    #label {
+        margin: 0;
+        position: relative;
+        top: 0;
+    }
+    .magnifyingGlass {
+        bottom: 9px;
+    }
+    .filter-list-rezepte ul {
+        margin-left: 0;
+    }
+    .filter-list-rezepte ul li {
+        padding: 5px 0px 5px 0px;
+        width: 96%;
+    }
+    #searchbar:focus {
+        width: 100%;
+    }
+    .filter-list-rezepte {
+        width: 100%;
+    }
+    #filter-options-recipe {
+        width: 100%;
+    }
+    .filter-list-rezepte li, .dropdown-btn {
+        text-align: center;
+    }
+    .dropdown-container {
+        padding-left: 0px;
+    }
+    /* Galerie */
+    .filter-list ul { 
+        margin-left: 0;
+    }
+    .filter-list ul li {
+        padding: 5px 0px 5px 0px;
+        width: 96%;
+    }
+    .filter-list { 
+        width: 100%;
+    }
+    #filter-options { 
+        width: 100%;
+    }
+    
+    div#aboutMe {
+        flex-direction: column-reverse;
+        justify-content: center;
+        width: 100%;
+    }
+    div.self-image {
+        display: grid;
+        justify-content: center;
+    }
+    /* div.selftext {
+        width: 100vw;
+    } */
+    #self-image {
+        margin-bottom: 2em;
+    }
+    #gif-sheep {
+        margin: 0;
+        justify-self: center;
+    }
+    .portfolio-heading {
+        font-size: 7vw;
+        margin: 0.7em 0;
+        margin-left: 1em;
+        padding: 0;
+    }
+    @keyframes moveSheep {
+        0% { transform: translateX(-85%); }
+        100% { transform: translateX(165%); }
+    }
+    #topBtn {
+        left: 20px;
+    }
+}
+
+
+@media (max-width: 1174px) {
+    div#checkbox {
+        align-items: flex-start;
+    }
+
+}
+
+@media (max-width: 1130px) {
+    .portfolio-theme {
+        flex-direction: column;
+    }
+    .portfolio-theme div p {
+        width: 90%;
+        font-size: 2vw;
+    }
+    .portfolio-theme img {
+        width: 28%;
+        margin-left: 5em;
+        border-radius: 5px;
+    }
+    .portfolio-theme video {
+        width: 39%;
+        margin-left: 5em;
+        align-self: flex-start;
+    }
+    .portfolio-theme .wide-picture {
+        width: 36%;
+        margin-left: 6em;
+    }
+    .portfolio-theme h2 {
+        font-size: 7vw;
+    }
+    #portfoliobutton {
+        font-size: 1.5em;
+        width: 30vw;
+    }
+    div.selftext {
+        font-size: 0.7em;
+    }
+    #Name {
+        font-size: 5vw;
+    }
+    .informationtext {
+        font-size: 2.5vw;
+    }
+}
+
+@media (max-width: 973px){
+    .recipelink {
+        flex-direction: column;
+    }
+    header a div {
+        font-size: 10vw;
+    }
+    .recipelink h2 {
+        font-size: 6vw;
+    }
+    .container .box {
+        flex-direction: column;
+    }
+    .container .box .image-column {
+        width: 100%;
+    }
+    div.main-index {
+        flex-direction: column;
+        align-content: space-around;
+        justify-content: center;
+        width: 95%;
+        margin: 20px auto;
+    }
+    .vl {
+        display: none;
+    }
+    .hl {
+        height: 1px;
+        width: 100%;
+        background-color: #36401f;
+        display: block;
+        display: flex;
+        justify-self: center;
+    }
+    div.recipes {
+        justify-content: center;
+        flex-direction: row;
+    }
+    div.photography {
+        justify-content: center;
+        flex-direction: row;
+    }
+    div.recipes img {
+        display: none;
+    }
+    div.photography img {
+        display: none;
+    }
+    #sheepgroup {
+        height: 50px;
+    }
+    #sheep1-head {
+        width: 100px;
+    }
+    #sheep1-body {
+        width: 100px;
+    }
+    #sheep1-frontfeet1 {
+        width: 100px;
+    }
+    #sheep1-frontfeet2 {
+        width: 100px;
+    }
+    #sheep1-backfeet1 {
+        width: 100px;
+    }
+    #sheep1-backfeet2 {
+        width: 100px;
+    }
+
+    #sheep2-head {
+        width: 100px;
+        left: 230px;
+    }
+    #sheep2-body {
+        width: 100px;
+        left: 230px;
+    }
+    #sheep2-frontfeet1 {
+        width: 100px;
+        left: 230px;
+    }
+    #sheep2-frontfeet2 {
+        width: 100px;
+        left: 230px;
+    }
+    #sheep2-backfeet1 {
+        width: 100px;
+        left: 230px;
+    }
+    #sheep2-backfeet2 {
+        width: 100px;
+        left: 230px;
+    }
+
+    #sheep3-head {
+        width: 100px;
+        left: 460px;
+    }
+    #sheep3-body {
+        width: 100px;
+        left: 460px;
+    }
+    #sheep3-frontfeet1 {
+        width: 100px;
+        left: 460px;
+    }
+    #sheep3-frontfeet2 {
+        width: 100px;
+        left: 460px;
+    }
+    #sheep3-backfeet1 {
+        width: 100px;
+        left: 460px;
+    }
+    #sheep3-backfeet2 {
+        width: 100px;
+        left: 460px;
+    }
+
+    #sheep4-head {
+        width: 100px;
+        left: -260px;
+    }
+    #sheep4-body {
+        width: 100px;
+        left: -260px;
+    }
+    #sheep4-frontfeet1 {
+        width: 100px;
+        left: -260px;
+    }
+    #sheep4-frontfeet2 {
+        width: 100px;
+        left: -260px;
+    }
+    #sheep4-backfeet1 {
+        width: 100px;
+        left: -260px;
+    }
+    #sheep4-backfeet2 {
+        width: 100px;
+        left: -260px;
+    }
+
+    #sheep5-head {
+        width: 100px;
+        left: -400px;
+    }
+    #sheep5-body {
+        width: 100px;
+        left: -400px;
+    }
+    #sheep5-frontfeet1 {
+        width: 100px;
+        left: -400px;
+    }
+    #sheep5-frontfeet2 {
+        width: 100px;
+        left: -400px;
+    }
+    #sheep5-backfeet1 {
+        width: 100px;
+        left: -400px;
+    }
+    #sheep5-backfeet2 {
+        width: 100px;
+        left: -400px;
+    }
+    @keyframes moveSheep {
+        0% { transform: translateX(-85%); }
+        100% { transform: translateX(160%); }
+    }
+
+    .contact-field {
+        grid-template-columns: 100%;
+        grid-template-rows: auto;
+        /* grid-template-rows: auto 4em auto 4em auto auto auto; */
+        height: 30em;
+    }
+    .Feld {
+        grid-column-start: 1;
+        grid-column-end: 2;
+        margin-left: 6px;
+    }
+    .front-writing {
+        align-self: end;
+    }
+    #message-text {
+        align-self: end;
+    }
+    .Feldn {
+        grid-column-end: 2;
+    }
+
+}
+
+@media (max-width: 957px) {
+    .time {
+        justify-self: start;
+    }
+    .amount {
+        justify-self: center;
+        margin-right: 13em;
+    }
+    .image-time {
+        grid-template-columns: 100%;
+        grid-template-rows: auto;
+        grid-template-areas: 
+            "Image"
+            "Time";
+    }
+}
+
+@media (max-width: 810px) {
+    .amount {
+        margin-right: 0;
+        margin-left: 10em;
+        justify-self: start;
+    }
+}
+
+@media (max-width: 765px) {
+    #self-image {
+        width: 300px; 
+    }
+    #gif-sheep {
+        width: 300px;
+    }
+    .portfolio-theme {
+        margin: 1em;
+    }
+    .portfolio-theme div p {
+        margin-top: 0;
+    }
+    .portfolio-theme h2 {
+        margin-bottom: 0.25em;
+    }
+    .portfolio-heading {
+        font-size: 10vw;
+        margin-left: 0.5em;
+        margin-bottom: 0.2em;
+    }
+    div.selftext {
+        margin: 1em;
+    }
+    .informationtext {
+        margin: 0.5em 3em;
+    }
+    main.mainKontakt {
+        margin: 0 1em;
+    }
+    .front-writing {
+        font-size: 1em;
+    }
+    #message-text {
+        font-size: 1em;
+    }
+    .back-writing {
+        font-size: 14px;
+    }
+    .Feld {
+        height: 3em;
+    }
+}
+
+@media (max-width: 690px) {
+    #recipe-image {
+        justify-self: start;
+        margin-top: 0;
+    }
+    .unterüberschrift {
+        font-size: 5vw;
+    }
+}
+
+@media (max-width: 670px) {
+    @keyframes moveSheep {
+        0% { transform: translateX(-150%); }
+        100% { transform: translateX(200%); }
+    }
+    .portfolio-theme video {
+        width: 45%;
+    }
+}
+
+
+@media (max-width: 560px) {
+    #recipe-image {
+        width: 300px;
+        height: 300px;
+    }
+    .main-recipes {
+        margin: 1.5rem;
+    }
+    #head-text h1 {
+        font-size: 11.5vw;
+    }
+}
+
+@media (max-width: 549px){
+    .portfolio-theme img {
+        margin-left: 3em;
+    }
+    .portfolio-theme video {
+        margin-left: 3em;
+    }
+    .portfolio-theme .wide-picture {
+        margin-left: 3em;
+    }
+    #portfoliobutton {
+        font-size: 1.5em;
+        width: 50vw;
+    }
+
+    .main-rezepte a {
+        margin-left: 1em;
+        margin-right: 1em;
+    }
+    .container .heading {
+        width: 80%;
+    }
+    .container .headingrezepte {
+        width: 80%;
+    }
+    .container .headingrezepte h3 {
+        font-size: 15vw;
+    }
+    .container .headingportfolio {
+        width: 80%;
+    }
+    .container .headingportfolio h3 {
+        font-size: 15vw;
+    }
+    .footertext {
+        gap: 30px;
+    }
+    .footertext a {
+        font-size: 4.5vw;
+    } 
+}
+
+/* @media (max-width: 485px) {
+    .main-recipes h1 {
+        font-size: 7vw;
+    }
+} */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
