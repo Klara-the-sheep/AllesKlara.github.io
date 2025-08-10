@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style_rezepte.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<style>
+    body {
+      background: #fff;
+      margin: 20px
+    }
+    .drucken {
+        display: none;
+    }
+    #Rezeptbild {
+        justify-self: end;
+        margin-top: 5rem;
+        border-radius: 10px;
+        height: 200px;
+    }
+    #Zutaten {
+        grid-column-start: 1;
+        grid-column-end: end;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    #head {
+        grid-column-start: 1;
+        grid-column-end: end;
+    }
+    #Kopftext {
+        width: 65%;
+    }
+
+</style>
+<body>
+    
+    <main>
+        <img  id="Rezeptbild" src="../../Übungsseiten/bild1.jpg" alt="Bild 1">
+        
+        <div id=head>
+            <div id="Kopftext">
+                <h1>Japche</h1>
+                <button class="drucken" type="button">
+                    <span class="material-symbols-outlined"> Drucken <i class="fa fa-print"></i></span>
+                </button>
+                <p>Japche (koreanisch: 잡채) kommt aus Korea und ist eine Art Nudelsalt aus Süßkartoffelnudeln, gebratemnem Gemüse und Fleisch. 
+                Es kann als Nebenspeise oder Hauptspeise gegessen werden und warm oder kalt serviert werden.</p>
+            </div>
+            <div id="Zutaten">
+                <div id="hauptzutaten">
+                    <h2>Zutaten</h2>
+                    <ul>
+                        <li>300g Koreanische Glassnudeln (당면 Dangmyeon)</li>
+                        <li>2 Zwieblen</li>
+                        <li>2 Möhren</li>
+                        <li>200g Blattspinat (frisch oder Tiefgefrohren(vorher auftauen))</li>
+                        <li>3 Shitake Pilze</li>
+                        <li>3 EL Sesamöl</li>
+                        <li>3 EL Sojasoße</li>
+                        <li>1,5 EL (brauner) Zucker</li>
+                        <li>2 EL Sesam</li>
+                    </ul>
+                </div>
+                <div id="mariande">
+                    <h3>Marinade für das Fleisch</h3>
+                    <ul>
+                        <li>250g Rindfleisch</li>
+                        <li>2 TL Sojasoße</li>
+                        <li>1TL Sesamöl</li>
+                        <li>1tl brauner Zucker</li>
+                        <li>1 Knoblauchzehe (bei bedarf mehr)</li>
+                        <li>Pfeffer</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div id="preparation">
+            <h2>Zubereitung</h2>
+            <h3>Fleisch</h3>
+            <p>Fleisch in Mundgerechte Stücke schneiden. Diese mit Knoblauch, Zucker, Pfeffer, Sojasoße und Sesamöl vermengen. 
+                Für ca. 60 Minuten in den Kühlschrank stellen.</p>
+            <h3>Nudeln</h3>
+            <p>Nudeln nach Packungsanleitung kochen (meistens um die 6 Minuten) oder für ca. 30 Minuten in kochendem Wasser einweichen. 
+                Die nudeln sollten durchsichtig werden und bis in die Mitte weich sein.</p>
+            <p>Die fertig gekochten Nudeln abgießen und mit der Schere die Nudeln ein paar mal schneiden, damit sie kürzer werden. 
+                Während sie noch warm sind mit Sojasoße, Sesamöl und Zucker würzen.</p>
+            <h3>Gemüse</h3>
+            <p>Zwieblen in kleine Spalten schneiden. Die Möhren in kleine, dünne Streifen schneiden. Eventuell einen Julienschneider/-raspel verwenden.</p>
+            <p>Bei frischem Spinat: Den Spinat für ca. 30 Sekunden in kochendem Wasser blanchieren. Unter kaltem Wasser abschrecken.
+                Aus dem Spinat das Wasser herausdrücken.</p>
+            <p>Bei gedrocknenten Shitake Pilzen: Die Pilze in warmen Wasser quellen lassen bis sie sich vollgesaugt haben.
+                Unter kaltem Wasser die Pilze säubern. Die Pilze in dünne Streifen schneiden.</p>    
+            
+            <h3>Anbraten</h3>
+            <p>Man kann alles in einer Pfanne nacheinander anbraten: Zwiebeln -> Möhren -> Pilze -> Spinat -> Fleisch.
+                Eventuell zwischendrin Krümel entfernen oder etwas Öl nachschütten.</p>
+            <p>Etwas Öl in die Pfanne tun und die Zwiebeln mit einer Prise Salz anbraten. Sie sollten durchsichtig aber nicht Braun werden. Aus der Pfanne nehmen.</p>
+            <p>In Etwas Öl die Möhren mit einer Prise Salz anbraten bis sie nur och ein wenig knack haben. Ca. 1 Minute. Aus der Pfanne nehmen. </p>
+            <p>Die Pile mit etwas Öl und einer Prise Salz für etwas 3 Minuten anbraten.</p>
+            <p>Den Spinat in etwas Öl und einer Prise Salz für ca. 30 Sekunden anbraten. Aus der Pfanne nehmen.</p>
+            <p>Das marinierte Fleisch in etwas Öl scharf anbraten. Eventuell in mehrene kleienren Portionen. Aus der Pfanne nehmen.</p>
+            
+            <h3>Mischen</h3>
+            <p>Mixe alle gebratenen Zutaten mit den Nudeln. Mit den Händen geht das sehr einfach.</p>
+            <p>Eventuell noch etwas Sojasoße (2EL), Zucker (2TL) und Sesamöl (1,5EL) für den finalen Touch hinzufügen</p>
+
+        </div>
+    </main>
+   <script>
+    const buttonDrucken = document.querySelector(".drucken");
+      buttonDrucken.addEventListener("click", () => window.print());
+   </script>
+</body>
+</html>

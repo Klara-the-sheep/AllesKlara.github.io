@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALLES KLARA.</title>
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon_sheep_rund.png">
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <script src="script.js" defer></script>
+    <style>
+        body {
+            background-image: url("data:image/svg+xml,<svg id='patternId' width='100%' height='100%' xmlns='http://www.w3.org/2000/svg'><defs><pattern id='a' patternUnits='userSpaceOnUse' width='72' height='43.875' patternTransform='scale(1) rotate(0)'><rect x='0' y='0' width='100%' height='100%' fill='hsla(0, 0%, 100%, 0)'/><path d='m14.296 7.185 7.236 7.234L36.002-.048l14.47 14.47 7.236-7.233L36-14.518Zm-7.275 7.251 7.258 7.26 7.259-7.26-7.258-7.259zm-28.798 14.76 7.237 7.237L-.023 21.916 14.452 36.39l7.26-7.258L0 7.42Zm50.746 7.193-7.258-7.258-7.26 7.258 7.26 7.26zm57.568.046 7.24-7.238L72 7.42 50.282 29.137l7.259 7.259L72.02 21.918Zm-28.993-.042-7.26-7.258-7.258 7.258 7.26 7.26zm.233 14.742L36 29.358 14.223 51.135l7.258 7.258L36 43.875l14.518 14.517ZM50.453 14.45l7.259 7.26 7.258-7.26-7.258-7.257z'  stroke-width='1' stroke='hsla(122, 24%, 72%, 1)' fill='none'/></pattern></defs><rect width='800%' height='800%' transform='translate(0,-0.75)' fill='url(%23a)'/></svg>");
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="index.html"><div><b>ALLES KLARA.</b></div></a>
+        <div>
+            <nav>
+                <ul class="navigationbar">
+                    <li class="parent"><a href="recipe_overview.html?filterrecipe=allerezepte">Rezepte</a>
+                        <ul class="child">
+                            <li class="parent upperBorder"><a href="recipe_overview.html?filterrecipe=hauptspeisen">Hauptspeisen <span class="expand">>></span></a>
+                                <ul class="child topzero">
+                                    <li><a href="recipe_overview.html?filterrecipe=auflauf">Auflauf</a></li>
+                                    <li><a href="recipe_overview.html?filterrecipe=fleisch">Fleisch</a></li>
+                                    <li><a href="recipe_overview.html?filterrecipe=nudeln">Nudeln</a></li>
+                                    <li><a href="recipe_overview.html?filterrecipe=suppe">Suppen</a></li>
+                                    <li><a href="recipe_overview.html?filterrecipe=sosse">Soßen</a></li>
+                                </ul>
+                            </li>
+                            <li class="parent"><a href="recipe_overview.html?filterrecipe=nachspeise">Nachspeise</a></li>
+                            <li class="parent"><a href="recipe_overview.html?filterrecipe=salate">Salate <span class="expand">>></span></a>
+                                <ul class="child">
+                                    <li class="upperBorder"><a href="recipe_overview.html?filterrecipe=mitkartoffeln">Mit Kartoffeln</a></li>
+                                    <li><a href="recipe_overview.html?filterrecipe=mitnudeln">Mit Nudeln</a></li>
+                                </ul>
+                            </li>
+                            <li class="parent"><a href="recipe_overview.html?filterrecipe=backen">Backen <span class="expand">>></span></a>
+                                <ul class="child">
+                                    <li class="upperBorder"><a href="recipe_overview.html?filterrecipe=kekse">Kekse</a></li>
+                                    <li><a href="recipe_overview.html?filterrecipe=kuchen">Kuchen</a></li>
+                                    <li><a href="recipe_overview.html?filterrecipe=torten">Torten</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="parent"><a href="galerie.html?filter=allebilder" data-filter="allebilder">Fotografie</a>
+                        <ul class="child">
+                            <li class="parent" style="border-top: #36401f 1px solid;"><a href="galerie.html?filter=blumen" data-filter="blumen">Blumen</a></li>
+                            <li class="parent"><a href="galerie.html?filter=fruechte" data-filter="fruechte">Früchte</a></li>
+                            <li class="parent"><a href="galerie.html?filter=tiere" data-filter="tiere">Tiere</a></li>
+                            <li class="parent"><a href="galerie.html?filter=gruen" data-filter="gruen">Grün</a></li>
+                            <li class="parent"><a href="galerie.html?filter=gebaeude" data-filter="gebaeude">Gebäude</a></li>
+                        </ul>
+                    </li>
+                    <li class="parent"><a href="about_me.html">Über mich</a>
+                        <ul class="child">
+                            <li class="parent upperBorder"><a href="portfolio.html">Portfolio</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <a href="javascript:history.back()" class="back-button"><span><i class="fa-solid fa-arrow-left"></i></span></a>
+        <h1 class="portfolio-heading">Animation</h1>
+        <p class="informationtext">Um die Animationsprinzipien zu üben und erste Berührungspunkte mit Animationen zu haben, 
+            sollten wir verschiedenen kleine Animationen zeichnen.
+        </p>
+        <article class="portfolio-theme">
+            <div>
+                <h2>Morphen</h2>
+                <p>Aufgabe war es, aus dem Smiley ein anderes Objekt werden zu lassen, welches sich dann wieder zurück 
+                    zum Smiley entwickelt, sodass es ein unendlicher Loop entsteht.</p>
+            </div>
+            <video width="700" poster="assets/images/Morphaufgabe_poster.png" controls loop>
+                <source src="assets/videos/Morphaufgabe.mp4">
+            </video>
+        </article>
+
+        <article class="portfolio-theme">
+            <div>
+                <h2>Bouncing Ball</h2>
+                <p>Aufgabe war es, einen Ball auf der Stelle auf und ab springen zu lassen. 
+                    Dabei sollten auch die Animationsprinzipien wie "stretch and squash" berücksichtigt werden.</p>
+            </div>
+            <video width="700" poster="assets/images/bouncingBall_Poster.png" controls loop>
+                <source src="assets/videos/bouncing_ball_outline_lang.mp4">
+            </video>
+        </article>
+
+        <article class="portfolio-theme">
+            <div>
+                <h2>Walkcycle</h2>
+                <p>Aufgabe war es, eine Person laufen zu lassen. Dabei habe ich die Person auf der Stelle laufen lassen 
+                    und durch den sich bewegenden Hinter- und Vordergrund sieht es letzendlich so aus, 
+                    als würde die Person in der Welt vorwärtslaufen.</p>
+            </div>
+            <video width="700" poster="assets/images/walking_Poster.png" controls loop>
+                <source src="assets/videos/walking_busch_unscharf_ton.mp4">
+            </video>
+        </article>
+    </main>
+
+    <footer class="footer" id="footer">
+        <div class="footertext">
+            <a href="impressum.html">Impressum</a>
+            <a href="datenschutz.html">Datenschutz</a>
+            <a href="kontakt.html">Kontakt</a>
+        </div>
+        <div class="linkimage">
+            <a href="https://www.instagram.com/_alles.klara_/" target="_blank"><img class="responsive" src="assets/images/icon_instagram.png" alt="instagramlogo" onmouseover="changeImagei(1,this)" onmouseout="changeImagei(2,this)"></a>
+            <a href="https://discord.com/channels/klarathesheep" target="_blank"><img class="responsive" src="assets/images/icon_discord.png" alt="discordlogo" onmouseover="changeImaged(1,this)" onmouseout="changeImaged(2,this)"></a>
+            <a href="https://pin.it/1sPuT0eoL" target="_blank"><img class="responsive" src="assets/images/icon_pinterest.png" alt="pinterestlogo" onmouseover="changeImagep(1,this)" onmouseout="changeImagep(2,this)"></a>
+        </div>
+        <div class="copyright">Copyright &copy; <script>document.write(new Date().getFullYear())</script> ALLES KLARA.
+            <span id="date">Datum:</span>
+                <script>
+                    const date = new Date();
+                    const options = { year: 'numeric', month: 'short', day: 'numeric' };
+                    const formattedDate = date.toLocaleDateString('de-DE', options);
+                    document.write(formattedDate);
+                </script>
+            </div>
+    </footer>
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            const currentUrl = window.location.href;
+            const navLinks = document.querySelectorAll(".navigationbar a");
+
+            // navLinks.forEach(link => {
+            //     if (link.href === currentUrl || 
+            //         currentUrl.includes("pearl.html") || 
+            //         currentUrl.includes("animation.html")) {
+            //         link.classList.add("activenav"); // Markiert das aktuelle Element
+
+            //         // Schleife durch alle Eltern-Elemente und markiere diese
+            //         let parentLi = link.closest('.parent');
+            //         while (parentLi) {
+            //             parentLi.classList.add("parent-activenav"); // Markiert die Überkategorie
+            //             const parentLink = parentLi.querySelector('a');
+            //             if (parentLink) {
+            //                 parentLink.classList.add("activenav"); // Markiert das Elternmenü, wenn ein Untermenü aktiv ist
+            //             }
+            //             parentLi = parentLi.closest('.parent').parentElement.closest('.parent');
+            //         }
+            //     }
+            // });
+
+            // Manuell "Portfolio" als aktiv setzen, wenn auf "Pearl" oder "Animation"
+            if (currentUrl.includes("pearl.html") || currentUrl.includes("animation.html")) {
+                const portfolioLink = document.querySelector("a[href='portfolio.html']");
+                if (portfolioLink) {
+                    portfolioLink.classList.add("activenav");
+                    
+                    // Markiere auch das übergeordnete Listenelement (falls benötigt)
+                    let parentLi = portfolioLink.closest('.parent');
+                    while (parentLi) {
+                        parentLi.classList.add("parent-activenav");
+                        const parentLink = parentLi.querySelector('a');
+                        if (parentLink) {
+                            parentLink.classList.add("activenav");
+                        }
+                        parentLi = parentLi.closest('.parent').parentElement.closest('.parent');
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+</html>
